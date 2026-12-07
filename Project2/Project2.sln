@@ -26,3 +26,4 @@ void main() {
     printf("Меньшее число = %d\n", min);
 }
 //flaba5
+//fixs
